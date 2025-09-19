@@ -1,0 +1,35 @@
+TABLA PRINCIPAL #1:
+
+* LEXEMA: 'main' 
+ Atributos:
+ + tipo : 'funcion'
+ + numParam : 0
+	+ TipoRetorno : 'vacio'
+ + EtiqFuncion : 'Etmain1'
+
+* LEXEMA: 'parseInt' 
+ Atributos:
+ + tipo : 'entero'
+ + despl : 2
+
+* LEXEMA: 'prompt' 
+ Atributos:
+ + tipo : 'entero'
+ + despl : 0
+
+---------------------------------------------------------
+
+TABLA de la FUNCION main #2:
+
+* LEXEMA: 'target' 
+ Atributos:
+ + tipo : 'entero'
+ + despl : 0
+
+* LEXEMA: 'guess' 
+ Atributos:
+ + tipo : 'entero'
+ + despl : 2
+
+---------------------------------------------------------
+

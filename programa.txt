@@ -1,0 +1,9 @@
+function void main(void) {
+    var int target;
+	target = target + 1;
+    var int guess;
+	guess = parseInt(prompt("Guess a number between 1 and 10: "));
+    if (guess == target) 
+        output("Correct! You guessed it.");
+}
+main();
